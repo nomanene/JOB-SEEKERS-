@@ -1,0 +1,96 @@
+{
+  "company": {
+    "name": "Northeast Job Seekers Consultancy",
+    "shortName": "NJSC",
+    "tagline": "Your Journey to Employment Starts Here",
+    "established": "2025",
+    "phone": "+91 7042622859",
+    "whatsapp": "https://wa.me/917042622859",
+    "region": "Northeast India"
+  },
+  "hero": {
+    "headline": "Build Your Future with Northeast Job Seekers",
+    "subheadline": "Empowering youth across Northeast India with meaningful careers in Aviation, Luxury Hospitality, and International Cruise Lines.",
+    "typewriterLines": [
+      "Aviation Careers",
+      "Luxury Hospitality",
+      "International Cruise Lines",
+      "Global Job Opportunities",
+      "Your Dream Career Awaits"
+    ],
+    "stats": [
+      { "value": "100%", "label": "Placement Rate" },
+      { "value": "3+", "label": "Career Sectors" },
+      { "value": "0", "label": "Experience Needed" },
+      { "value": "FREE", "label": "Consultation" }
+    ]
+  },
+  "about": {
+    "description": "NJSC is dedicated to empowering youth by creating access to meaningful job opportunities both in India and abroad. Through transparent guidance and ethical practices, the consultancy has earned the trust of many by helping even those with no prior experience connect to global opportunities.",
+    "pillars": ["Transparent", "Ethical", "Trusted", "Global"]
+  },
+  "careerPathways": [
+    {
+      "title": "Aviation",
+      "icon": "✈️",
+      "description": "Launch your career in one of the world's most prestigious industries. From ground operations to cabin crew, we open doors to exciting aviation roles both in India and internationally."
+    },
+    {
+      "title": "Luxury Hospitality",
+      "icon": "🏨",
+      "description": "Grow in world-class Hospitality at luxury hotels and resorts. Build a rewarding career serving guests at 5-star properties across India and global destinations."
+    },
+    {
+      "title": "International Cruise Lines",
+      "icon": "🚢",
+      "description": "Explore opportunities on international Cruise Lines across India and abroad. Travel the world while building a professional career with competitive global salaries."
+    }
+  ],
+  "benefits": [
+    { "icon": "🌍", "title": "Global Work Experience", "desc": "Work with reputable international employers and gain experience that sets you apart." },
+    { "icon": "💰", "title": "Competitive Salaries", "desc": "Earn competitive salaries with professional growth opportunities that reward your dedication." },
+    { "icon": "🏘", "title": "Multicultural Workplaces", "desc": "Gain exposure to diverse cultures and international teams, broadening your professional network." },
+    { "icon": "🚀", "title": "Defined Career Pathways", "desc": "Clear, structured career pathways from entry-level to management in aviation, cruise, and hospitality." }
+  ],
+  "whoCanApply": [
+    "Class 8th Pass",
+    "Class 10th Pass",
+    "Class 12th Pass",
+    "Diploma Holders",
+    "Graduates",
+    "Post-Graduates"
+  ],
+  "whyJoin": [
+    {
+      "icon": "🚀",
+      "subtitle": "Priority Access",
+      "title": "Be First in Line",
+      "desc": "Get priority access to international openings before they fill. Early applicants get the best placements at the most prestigious employers."
+    },
+    {
+      "icon": "🌍",
+      "subtitle": "Global Confidence",
+      "title": "Go Global with Confidence",
+      "desc": "Gain internationally valued experience that sets you apart. Work across borders with confidence backed by our expert guidance."
+    },
+    {
+      "icon": "✅",
+      "subtitle": "Clear Pathway",
+      "title": "From Learning to Earning",
+      "desc": "A clear pathway to start your career, even with no experience. We train and guide you every step of the way until you succeed."
+    },
+    {
+      "icon": "⭐",
+      "subtitle": "Long-term Success",
+      "title": "Invest in Your Future",
+      "desc": "Build a professional life with us and upgrade your life skills. Your career is an investment — we help you make it count."
+    }
+  ],
+  "counters": [
+    { "value": 500, "suffix": "+", "label": "Youth Placed" },
+    { "value": 15, "suffix": "+", "label": "Partner Companies" },
+    { "value": 8, "suffix": "+", "label": "States Covered" },
+    { "value": 100, "suffix": "%", "label": "Ethical Guidance" }
+  ],
+  "mission": "Together, let us reduce unemployment in Northeast India by equipping young people with practical skills and real career opportunities. Your journey to employment starts right here at Northeast Job Seekers Consultancy."
+}
